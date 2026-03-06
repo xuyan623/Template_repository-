@@ -1,0 +1,26 @@
+{
+    files = {
+        [[oh-my-robot-framework\platform\osal\freertos\FreeRTOS\croutine.c]]
+    },
+    values = {
+        [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        {
+            "-g",
+            "-O0",
+            [[-ID:\oh-my-robot\oh-my-robot-framework\platform\osal\freertos\FreeRTOS\include]],
+            [[-ID:\oh-my-robot\oh-my-robot-framework\build\config\..\..\platform\bsp\boards\rm-a-board\osal\freertos]],
+            [[-ID:\oh-my-robot\oh-my-robot-framework\platform\osal\freertos\portable\gnu-rm\cortex-m4]],
+            [[-Ioh-my-robot-framework\lib\osal\include]],
+            [[-Ioh-my-robot-framework\lib\include]],
+            "-DFRAMEWORK_VERSION=\"v0.0.0+gunknown-nogit\"",
+            "-DOM_OSAL_EVENT_FLAGS_USABLE_MASK=0x00FFFFFFu",
+            "-mcpu=cortex-m4",
+            "-mthumb",
+            "-mfpu=fpv4-sp-d16",
+            "-mfloat-abi=hard"
+        }
+    },
+    depfiles = "croutine.o:  oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\croutine.c  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/FreeRTOS.h  D:/oh-my-robot/oh-my-robot-framework/platform/bsp/boards/rm-a-board/osal/freertos/FreeRTOSConfig.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/projdefs.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/portable.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/deprecated_definitions.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\portable\\gnu-rm\\cortex-m4/portmacro.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/mpu_wrappers.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/task.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/list.h  D:\\oh-my-robot\\oh-my-robot-framework\\platform\\osal\\freertos\\FreeRTOS\\include/croutine.h\
+",
+    depfiles_format = "gcc"
+}

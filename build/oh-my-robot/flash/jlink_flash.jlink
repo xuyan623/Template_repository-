@@ -1,0 +1,9 @@
+device STM32F407IG
+if swd
+speed 4000
+r
+halt
+loadfile build\cross\arm\debug\robot_project.hex
+r
+g
+q

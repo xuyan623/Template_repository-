@@ -1,0 +1,34 @@
+{
+    recheck = false,
+    options = {
+        os = "freertos",
+        board = "rm-a-board",
+        toolchain = "gnu-rm",
+        mode = "debug",
+        clean = true
+    },
+    mtimes = {
+        ["oh-my-robot-framework\\build\\rules\\context.lua"] = 1772636301,
+        ["oh-my-robot-framework\\platform\\osal\\index.lua"] = 1772636302,
+        ["oh-my-robot-framework\\build\\config\\xmake.lua"] = 1772636301,
+        ["oh-my-robot-framework\\platform\\sync\\xmake.lua"] = 1772636302,
+        ["oh-my-robot-framework\\build\\config\\..\\..\\platform\\osal\\index.lua"] = 1772636302,
+        ["oh-my-robot-framework\\build\\tasks\\flash.lua"] = 1772636301,
+        ["oh-my-robot-framework\\build\\toolchains\\xmake.lua"] = 1772636301,
+        ["oh-my-robot-framework\\build\\toolchains\\data.lua"] = 1772636301,
+        ["oh-my-robot-framework\\platform\\osal\\xmake.lua"] = 1772636302,
+        ["oh-my-robot-framework\\xmake.lua"] = 1772636302,
+        ["oh-my-robot-framework\\lib\\xmake.lua"] = 1772636302,
+        ["oh-my-robot-framework\\build\\config\\options.lua"] = 1772636301,
+        ["oh-my-robot-framework\\build\\tasks\\xmake.lua"] = 1772636301,
+        ["xmake.lua"] = 1772718411,
+        ["oh-my-robot-framework\\build\\rules\\board_assets.lua"] = 1772636301,
+        ["oh-my-robot-framework\\build\\rules\\xmake.lua"] = 1772636301,
+        ["oh-my-robot-framework\\platform\\bsp\\data\\boards\\index.lua"] = 1772673645,
+        ["oh-my-robot-framework\\build\\config\\defaults.lua"] = 1772636301,
+        ["oh-my-robot-framework\\platform\\bsp\\xmake.lua"] = 1772636302,
+        ["oh-my-robot-framework\\build\\xmake.lua"] = 1772636301,
+        ["oh-my-robot-framework\\build\\config\\..\\..\\platform\\bsp\\data\\boards\\index.lua"] = 1772673645,
+        ["oh-my-robot-framework\\build\\rules\\image_convert.lua"] = 1772636301
+    }
+}

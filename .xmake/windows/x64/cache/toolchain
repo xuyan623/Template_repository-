@@ -1,0 +1,245 @@
+{
+    tool_target_tar_awsystems_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    ["gnu-rm_arch_arm_plat_cross"] = {
+        arch = "arm",
+        bindir = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin]],
+        cross = "arm-none-eabi-",
+        __global = true,
+        sdkdir = "D:/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi",
+        plat = "cross",
+        __checked = {
+            sdkdir = "D:/arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi",
+            bindir = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin]],
+            cross = "arm-none-eabi-"
+        }
+    },
+    tool_target_tar_osal_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_bsp_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_robot_project_cross_arm_as = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awcore_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awalgo_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awalgo_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awasync_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_os_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_sync_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awosal_probe_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_robot_project_cross_arm_ld = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-g++]],
+        toolname = "gxx",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awsystems_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awdrivers_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_sync_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awosal_probe_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_robot_project_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_board_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_os_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awdrivers_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awasync_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_board_cross_arm_ar = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc-ar]],
+        toolname = "gcc_ar",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    },
+    tool_target_tar_awcore_cross_arm_cc = {
+        program = [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-gcc]],
+        toolname = "gcc",
+        toolchain_info = {
+            arch = "arm",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            name = "gnu-rm",
+            plat = "cross"
+        }
+    }
+}

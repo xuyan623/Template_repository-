@@ -1,0 +1,148 @@
+{
+    board = {
+        __sourceinfo_default = {
+            ["rm-c-board"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 193
+            }
+        },
+        default = "rm-c-board",
+        __sourceinfo_showmenu = { },
+        __sourceinfo_values = {
+            ["rm-a-board"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 198
+            },
+            ["rm-c-board"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 198
+            }
+        },
+        values = {
+            "rm-a-board",
+            "rm-c-board"
+        },
+        check_after = func"\27LuaT\0\25ì\13\
+\26\
+\4\8\8xV\0\0\0\0\0\0\0\0\0\0\0(w@\9≤@.\\oh-my-robot-framework\\build\\config\\options.lua\1 \1˙\1\0\21ã\0\0\0\3Å\0\0ƒ\0\2\2\11\1\0\0É\1\1\0\19\2\1\0R\0\0\0â\2\1\0\18\2\3\5D\1\3\2ã\1\0\0\3\2\2\0ì\2\1\0R\0\0\0\9\3\1\0í\2\3\6ƒ\1\3\2\9\2\2\0Ä\2\3\0D\2\2\2â\2\3\0¥\2\5\0Ω\2\127\0008\1\0Äã\2\0\5\3\3\3\0ƒ\2\2\1é\2\2\7ƒ\2\1\2¬\2\0\0008\3\0Ä\14\3\5\8B\3\0\0∏\1\0Ä\14\3\5\8\14\3\6\9BÉ\0\0008\0\0Ä\8\3\0\0â\3\4\0\0\4\0\0Ä\4\1\0\9\5\3\0Ä\5\6\0\3\6\4\0ƒ\3\6\1â\3\5\0\0\4\1\0Ä\4\5\0ƒ\3\3\1â\3\6\0\0\4\0\0â\4\7\0\3\5\4\0ƒ\3\4\2\14\4\4\
+ã\4\0\0\3Ö\5\0ì\5\1\0R\0\0\0\9\6\8\0í\5\3\12ƒ\4\3\2\14\5\9\12Ä\5\7\0D\5\2\2é\5\9\13\0\6\
+\0ƒ\5\2\2\14\6\9\14Ä\6\
+\0D\6\2\2é\6\3\15\14\7\4\16Ä\7\8\0\0\8\11\0ƒ\6\4\2\14\7\3\17Ä\7\13\0D\7\2\1\14\7\3\18Ä\7\12\0D\7\2\1\14\7\3\19é\7\4\16\0\8\8\0Ä\8\12\0D\7\4\2é\7\3\20\14\8\4\16Ä\8\8\0ƒ\7\3\2\14\8\2\21ì\8\4\0R\0\0\0í\8\
+\8í\8\22\7\14\9\
+\8\14\9\18\24í\8\23\18í\8\25\11í\8\26\14í\8\27\15D\8\2\1\14\8\9\28Ä\8\2\0\0\9\7\0ã\9\0\29\3\
+\15\0ƒ\9\2\0D\8\0\1G\8\1\0ü\4áimport\4îcore.project.config\4åoh-my-robot\4àrootdir\4étoolchain_lib\4Üraise\4¶board list empty: no board data found\4ãget_preset\4Üboard\4Öname\4ètoolchain_name\4Ñbsp\4åget_profile\4çresolve_arch\4êget_arch_traits\4ñresolve_platform_arch\4ëtoolchain_config\4îapply_platform_arch\4ïvalidate_arch_traits\4èmap_arch_flags\4äget_flags\4íset_context_extra\4ãboard_name\4ächip_name\4Öchip\4Öarch\4ãarch_flags\4êtoolchain_flags\4òupdate_board_os_context\4ãget_config\4Éosâ\0\0\0\1\1\0\1\9\0\1\16\0\1\
+\0\1\15\0\1\11\0\1\17\0\1\2\0Ä\2\0\0\1\0\0\0\0\0\0\1\0\0\0\0\0\0\1\0\0\1\0\0\0\1\0\0\3\0\1\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\1\0\0\0\3\0\0\0\0\1\1\0\0\0\0\0\0\1\0\0\1\0\0\1\0\0\1\1\1\2¸\5\0\0\1\0\0\1\1\1\2¸\5\1\2˝\5\0\0\1\1\1\0\0\1\1\1˙\8\0\0\0\0\0\0\1ÄêáoptionÄáconfigÉåoh_my_robotäétoolchain_libëítoolchain_contextîápresetùçpreset_boardßãboard_name∑ètoolchain_name∏Ñbspøàprofile¬Öarch≈åarch_traits»éplatform_archÕãarch_flagsÿêtoolchain_flags‹âÖ_ENVçmodules_rootôapply_toolchain_defaultsçboard_valuesîapply_preset_optionïpersist_flash_presetïresolve_option_valueédefault_boardâbsp_root",
+        __sourceinfo_description = {
+            ["select board"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 196
+            }
+        },
+        __sourceinfo_check = { },
+        description = "select board",
+        __scriptdir = [[D:\oh-my-robot\oh-my-robot-framework\build\config]],
+        showmenu = true
+    },
+    sync_accel = {
+        __sourceinfo_default = {
+            auto = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 304
+            }
+        },
+        __sourceinfo_showmenu = { },
+        __sourceinfo_values = {
+            none = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 307
+            },
+            auto = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 307
+            }
+        },
+        showmenu = true,
+        values = {
+            "auto",
+            "none"
+        },
+        description = "select sync accel backend",
+        __sourceinfo_description = {
+            ["select sync accel backend"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 306
+            }
+        },
+        __scriptdir = [[D:\oh-my-robot\oh-my-robot-framework\build\config]],
+        default = "auto"
+    },
+    semihosting = {
+        __sourceinfo_default = {
+            off = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 314
+            }
+        },
+        __sourceinfo_showmenu = { },
+        __sourceinfo_values = {
+            off = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 317
+            },
+            on = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 317
+            }
+        },
+        showmenu = true,
+        values = {
+            "off",
+            "on"
+        },
+        description = "select semihosting mode",
+        __sourceinfo_description = {
+            ["select semihosting mode"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 316
+            }
+        },
+        __scriptdir = [[D:\oh-my-robot\oh-my-robot-framework\build\config]],
+        default = "off"
+    },
+    os = {
+        __sourceinfo_default = {
+            freertos = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 258
+            }
+        },
+        default = "freertos",
+        __sourceinfo_showmenu = { },
+        __sourceinfo_values = {
+            freertos = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 263
+            }
+        },
+        values = "freertos",
+        check_after = func"\27LuaT\0\25ì\13\
+\26\
+\4\8\8xV\0\0\0\0\0\0\0\0\0\0\0(w@\9≤@.\\oh-my-robot-framework\\build\\config\\options.lua\2ã\2©\1\0\16ﬁã\0\0\0\3Å\0\0ƒ\0\2\2\11\1\0\0É\1\1\0\19\2\1\0R\0\0\0â\2\1\0\18\2\3\5D\1\3\2ã\1\0\0\3\2\2\0ì\2\1\0R\0\0\0\9\3\1\0í\2\3\6ƒ\1\3\2\9\2\2\0Ä\2\3\0D\2\2\2â\2\3\0¥\2\5\0Ω\2\127\0008\1\0Äã\2\0\5\3\3\3\0ƒ\2\2\1é\2\2\7ƒ\2\1\2¬\2\0\0008\3\0Ä\14\3\5\8B\3\0\0∏\1\0Ä\14\3\5\8\14\3\6\9BÉ\0\0008\0\0Ä\8\3\0\0â\3\4\0\0\4\0\0Ä\4\1\0\9\5\3\0Ä\5\6\0\3\6\4\0ƒ\3\6\1â\3\5\0\0\4\0\0â\4\6\0\3\5\4\0ƒ\3\4\2\14\4\4\
+ã\4\0\11é\4\9\12\9\5\7\0Ä\5\7\0ƒ\4\3\2\11\5\0\8\14\5\
+\13Ä\5\9\0D\5\2\2BÖ\0\0008\2\0Ä\11\5\0\5É\5\7\0\0\6\7\0µ\5\2\0D\5\2\1\14\5\2\15ì\5\2\0R\0\0\0í\5\
+\8í\5\16\7D\5\2\1\11\5\0\17É\5\9\0D\5\2\2B\5\0\0∏\6\0Ä<Ö\19\0∏\5\0Äã\5\0\0\3\6\
+\0ì\6\1\0R\0\0\0\9\7\8\0í\6\3\14ƒ\5\3\2\14\6\11\21Ä\6\2\0\0\7\
+\0Ä\7\7\0D\6\4\1«\5\1\0ñ\4áimport\4îcore.project.config\4åoh-my-robot\4àrootdir\4étoolchain_lib\4Üraise\4†os list empty: no os data found\4ãget_preset\4Éos\4Öname\4ètoolchain_name\4Öpath\4Öjoin\4Üisdir\4èos not found: \4íset_context_extra\4àos_name\4ãget_config\4Üboard\4Å\4Ñbsp\4òupdate_board_os_contextâ\0\0\0\1\1\0\1\9\0\1\18\0\1\
+\0\1\11\0\1\19\0\1\3\0\1\2\0Äﬁ\2\0\0\1\0\0\0\0\0\0\1\0\0\0\0\0\0\1\0\0\1\0\0\0\1\0\0\3\0\1\0\0\0\0\0\0\0\0\0\1\0\0\0\0\0\0\2\0\0\0\0\1\1\0\0\0\0\1\0\0\0\0\0\1\0\0\0\0\3\0\0\1\1˛\4\0\0\1\0\0\0\1\0\0\0\0\0\0\1\0\0\0\0\2ÄåáoptionÄﬁáconfigÉﬁåoh_my_robotäﬁétoolchain_libëﬁítoolchain_contextîﬁápresetùﬁäpreset_osßﬁàos_name≥ﬁètoolchain_name¥ﬁáos_dirπﬁãboard_nameÕﬁÑbspÿ›âÖ_ENVçmodules_rootôapply_toolchain_defaultsäos_valuesîapply_preset_optionïresolve_option_valueãdefault_osäosal_rootâbsp_root",
+        __sourceinfo_description = {
+            ["select os/rtos"] = {
+                file = [[.\oh-my-robot-framework\build\config\options.lua]],
+                line = 261
+            }
+        },
+        __sourceinfo_check = { },
+        description = "select os/rtos",
+        __scriptdir = [[D:\oh-my-robot\oh-my-robot-framework\build\config]],
+        showmenu = true
+    }
+}

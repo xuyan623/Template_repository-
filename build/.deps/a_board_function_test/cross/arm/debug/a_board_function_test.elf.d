@@ -1,0 +1,42 @@
+{
+    files = {
+        [[build\.objs\a_board_function_test\cross\arm\debug\oh-my-robot-framework\platform\bsp\boards\rm-a-board\__\__\boards\rm-a-board\startup\gcc\startup_stm32f427xx.s.o]],
+        [[build\.objs\a_board_function_test\cross\arm\debug\a-board-function-test\source\test.c.o]],
+        [[build\.objs\a_board_function_test\cross\arm\debug\oh-my-robot-framework\platform\bsp\boards\rm-a-board\source\peripherals\can\bsp_can_it.c.o]],
+        [[build\.objs\a_board_function_test\cross\arm\debug\oh-my-robot-framework\platform\bsp\boards\rm-a-board\source\peripherals\serial\serial_it.c.o]],
+        [[build\cross\arm\debug\libtar_awcore.a]],
+        [[build\cross\arm\debug\libtar_os.a]],
+        [[build\cross\arm\debug\libtar_sync.a]],
+        [[build\cross\arm\debug\libtar_awdrivers.a]],
+        [[build\cross\arm\debug\libtar_board.a]],
+        [[build\cross\arm\debug\libtar_bsp.a]],
+        [[build\cross\arm\debug\libtar_awsystems.a]],
+        [[build\cross\arm\debug\libtar_awasync.a]],
+        [[build\cross\arm\debug\libtar_awalgo.a]],
+        [[build\cross\arm\debug\libtar_awosal_probe.a]]
+    },
+    values = {
+        [[D:\arm-gnu-toolchain-15.2.rel1-mingw-w64-i686-arm-none-eabi\bin\arm-none-eabi-g++]],
+        {
+            "--specs=nosys.specs",
+            "--specs=nano.specs",
+            [[-Lbuild\cross\arm\debug]],
+            "-ltar_awosal_probe",
+            "-ltar_awalgo",
+            "-ltar_awasync",
+            "-ltar_awsystems",
+            "-ltar_board",
+            "-ltar_awdrivers",
+            "-ltar_sync",
+            "-ltar_os",
+            "-ltar_awcore",
+            "-lc",
+            "-lm",
+            [[-TD:\oh-my-robot\oh-my-robot-framework\platform\bsp\boards\rm-a-board\..\..\boards\rm-a-board\linker\gcc\stm32f427iihx.ld]],
+            "-mcpu=cortex-m4",
+            "-mthumb",
+            "-mfpu=fpv4-sp-d16",
+            "-mfloat-abi=hard"
+        }
+    }
+}

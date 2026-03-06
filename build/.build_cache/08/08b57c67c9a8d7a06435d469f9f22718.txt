@@ -1,0 +1,15 @@
+{
+    errdata = "\27[01m\27[Koh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_canfd.c:\27[m\27[K In function '\27[01m\27[Kcanfd_msgbuffer_alloc\27[m\27[K':\
+\27[01m\27[Koh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_canfd.c:25:24:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Ktaking address of packed member of '\27[01m\27[Kstruct CanFdMsgContainer\27[m\27[K' may result in an unaligned pointer value [\27[01;35m\27[K-Waddress-of-packed-member\27[m\27[K]\
+   25 |         INIT_LIST_HEAD(\27[01;35m\27[K&msg_list[i].listNode.fifoListNode\27[m\27[K);\
+      |                        \27[01;35m\27[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\27[m\27[K\
+\27[01m\27[Koh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_canfd.c:26:24:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Ktaking address of packed member of '\27[01m\27[Kstruct CanFdMsgContainer\27[m\27[K' may result in an unaligned pointer value [\27[01;35m\27[K-Waddress-of-packed-member\27[m\27[K]\
+   26 |         INIT_LIST_HEAD(\27[01;35m\27[K&msg_list[i].listNode.matchedListNode\27[m\27[K);\
+      |                        \27[01;35m\27[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\27[m\27[K\
+\27[01m\27[Koh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_canfd.c:27:18:\27[m\27[K \27[01;35m\27[Kwarning: \27[m\27[Ktaking address of packed member of '\27[01m\27[Kstruct CanFdMsgContainer\27[m\27[K' may result in an unaligned pointer value [\27[01;35m\27[K-Waddress-of-packed-member\27[m\27[K]\
+   27 |         list_add(\27[01;35m\27[K&msg_list[i].listNode.fifoListNode\27[m\27[K, free_list_head);\
+      |                  \27[01;35m\27[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\27[m\27[K\
+At top level:\
+\27[01m\27[Kcc1.exe:\27[m\27[K \27[01;36m\27[Knote: \27[m\27[Kunrecognized command-line option '\27[01m\27[K-Wno-gnu-line-marker\27[m\27[K' may have been intended to silence earlier diagnostics\
+"
+}

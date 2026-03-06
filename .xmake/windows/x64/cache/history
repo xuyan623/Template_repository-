@@ -1,0 +1,15 @@
+{
+    cmdlines = {
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\update_intellisense.lua .vscode clangd]],
+        "xmake ",
+        "xmake flash",
+        "xmake flash",
+        "xmake check",
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\explorer.lua]],
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\config.lua]],
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\explorer.lua]],
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\config.lua]],
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\explorer.lua]],
+        [[xmake l c:\Users\xuyan\.vscode\extensions\tboox.xmake-vscode-2.5.4\assets\config.lua]]
+    }
+}

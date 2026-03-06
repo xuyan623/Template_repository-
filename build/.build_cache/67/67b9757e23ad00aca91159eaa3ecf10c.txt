@@ -1,0 +1,15 @@
+{
+    errdata = "oh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_can.c: In function 'can_msgbuffer_alloc':\
+oh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_can.c:25:24: warning: taking address of packed member of 'struct CanMsgContainer' may result in an unaligned pointer value [-Waddress-of-packed-member]\
+   25 |         INIT_LIST_HEAD(&msg_list[i].listNode.fifoListNode);\
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\
+oh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_can.c:26:24: warning: taking address of packed member of 'struct CanMsgContainer' may result in an unaligned pointer value [-Waddress-of-packed-member]\
+   26 |         INIT_LIST_HEAD(&msg_list[i].listNode.matchedListNode);\
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\
+oh-my-robot-framework\\lib\\drivers\\src\\peripheral\\can\\hal_can.c:27:18: warning: taking address of packed member of 'struct CanMsgContainer' may result in an unaligned pointer value [-Waddress-of-packed-member]\
+   27 |         list_add(&msg_list[i].listNode.fifoListNode, free_list_head);\
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\
+At top level:\
+cc1.exe: note: unrecognized command-line option '-Wno-gnu-line-marker' may have been intended to silence earlier diagnostics\
+"
+}
